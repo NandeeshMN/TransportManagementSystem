@@ -44,12 +44,4 @@ A comprehensive desktop-based transport management software developed using *Pyt
 - View all created trips
 - Status tracking and delivery overview
 
----
 
-## 🖼 Screenshots
-
-| Home | Create Trip| Add Bill |
-|------|-------------|----------|
-| ![Home](./screenshots/UI.png) | ![Create Trip](./screenshots/Trip_Sheet.png ) | ![Add Bill](./screenshots/Bill.png) |
-
----
